@@ -316,20 +316,65 @@
         <button class="lang-btn" data-lang="en">English</button>
       </div>
     </div>
-    <p class="sub" data-i18n="subtitle">2027.1.2(토) – 1.7(목) · 주말·월차 근교·서울 / 평일(월·화) 망포·수원 로컬 &amp; 포차</p>
+    <p class="sub" data-i18n="subtitle">2027.1.1(금) – 1.6(수) · 입국 1/1(금) KE2028 ICN T2 20:30 · 출국 1/6(수) KE2029 ICN T2 16:20</p>
     <div style="font-size:12px;color:var(--quiet)" data-i18n="howTo">각 장소의 운영시간·브레이크타임·예상 비용을 확인하고 좋아요·변경 요청·패스를 누른 뒤, 맨 아래 '의견 요약 복사'로 보내주세요.</div>
   </header>
 
   <nav class="day-tabs" id="dayTabs">
     <button class="day-tab active" data-day="all" data-i18n="tabAll">전체</button>
+    <button class="day-tab" data-day="d1" data-i18n="tabD1">1/1(금) 야식</button>
     <button class="day-tab" data-day="d2">1/2(토)</button>
     <button class="day-tab" data-day="d3">1/3(일)</button>
     <button class="day-tab" data-day="d4">1/4(월)</button>
     <button class="day-tab" data-day="d5">1/5(화)</button>
-    <button class="day-tab" data-day="d6">1/6(수)</button>
+    <button class="day-tab" data-day="d6" data-i18n="tabD6">1/6(수) 출국</button>
+    <button class="day-tab" data-day="seoul" data-i18n="tabSeoul">서울 후보</button>
     <button class="day-tab" data-day="spa" data-i18n="tabSpa">♨️ 불가마</button>
-    <button class="day-tab" data-day="d7">1/7(목)</button>
   </nav>
+
+  <!-- 1/1 (Fri) Arrival & Late-night Feast -->
+  <section class="day-section" data-day="d1">
+    <div class="day-head">
+      <h2 class="day-title" data-i18n="d1_title">1/1(금) · 입국 &amp; 도착 야식 추천 (KE2028 · T2 20:30)</h2>
+      <span class="day-tag" data-i18n="tagNight">도착 · 야식</span>
+    </div>
+    <div class="warn" data-i18n="d1_warn">20:30 인천 T2 착륙 → 입국수속·픽업 후 망포동 약 22:15~22:45 도착 예상! 1/1 신정이라 출발 전 전화로 영업 여부를 한 번 확인하세요.</div>
+    <article class="card" data-id="d4_seoul24">
+      <div class="card-top">
+        <h3 class="place-name" data-i18n="d4_s3_n">노대감감자탕 매탄본점 (추천 야식 · 1988년 노포)</h3>
+        <span class="time-chip">24시간 · 네이버 ★4.39 (2,408)</span>
+      </div>
+      <div class="meta">
+        <div><strong data-i18n="lblHours">운영/BT</strong> <span data-i18n="d4_s3_h">매일 24시간 영업 (연중무휴 · BT 없음 · 1/1 신정은 전화 확인 권장)</span></div>
+        <div><strong data-i18n="lblFeat">대표 메뉴</strong> <span data-i18n="d4_s3_m">뼈다귀감자탕(소 29,000/중 34,000/대 39,000) · 묵은지뼈찜(소 30,000~) · 뼈해장국(9,000원)</span></div>
+        <div><strong data-i18n="lblPrice">예상 비용</strong> <span data-i18n="d4_s3_p">1인 약 1.2~1.8만 원 (포장·배달 가능)</span></div>
+        <div><strong data-i18n="lblMove">이동</strong> <span data-i18n="d4_s3_mv">영통구 산남로 2 (매탄동) · 031-293-5070 · 전용 주차장 없음</span></div>
+      </div>
+      <div class="links">
+        <a class="ext" href="https://www.diningcode.com/profile.php?rid=5BwMkSnN73JE" target="_blank" rel="noopener" data-i18n="lnkBlog">메뉴·후기</a>
+        <a class="ext" href="tel:031-293-5070" data-i18n="lnkCall">전화 문의</a>
+      </div>
+      <div class="vote-row"></div>
+    </article>
+
+    <article class="card" data-id="d5_bindae">
+      <div class="card-top">
+        <h3 class="place-name" data-i18n="d5_bd_n">빈대떡신사 권선동점 (추천 야식 · 겨울 굴전)</h3>
+        <span class="time-chip" data-i18n="d5_bd_t">16:00–01:00 · 일 휴무</span>
+      </div>
+      <div class="meta">
+        <div><strong data-i18n="lblHours">운영/BT</strong> <span data-i18n="d5_bd_h">월–토 16:00–01:00 (일요일 휴무 · 금요일 야식/포장 OK)</span></div>
+        <div><strong data-i18n="lblFeat">대표 메뉴</strong> <span data-i18n="d5_bd_m">겨울 계절 굴전(18,000원) · 굴무침(23,000원) · 굴탕(25,000원) · 모둠전(25,000원) · 녹두빈대떡(14,000원)</span></div>
+        <div><strong data-i18n="lblPrice">예상 비용</strong> <span data-i18n="d5_bd_p">1인 약 1.5~2.5만 원 (수원페이 가능)</span></div>
+        <div><strong data-i18n="lblMove">이동</strong> <span data-i18n="d5_bd_mv">권선구 세권로304번길 44 삼성프라자 104호 (매탄권선역 도보 7분) · 031-238-7901</span></div>
+      </div>
+      <div class="links">
+        <a class="ext" href="https://www.diningcode.com/profile.php?rid=5L2BoJoQj5Jj" target="_blank" rel="noopener" data-i18n="lnkBlog">메뉴·후기</a>
+        <a class="ext" href="tel:031-238-7901" data-i18n="lnkCall">전화 문의</a>
+      </div>
+      <div class="vote-row"></div>
+    </article>
+  </section>
 
   <!-- 1/2 (Sat) -->
   <section class="day-section" data-day="d2">
@@ -350,6 +395,49 @@
       <div class="links">
         <a class="ext" href="https://www.soomyland.com/" target="_blank" rel="noopener" data-i18n="lnkOfficial">공식 사이트</a>
         <a class="ext" href="https://b-s-d.tistory.com/435" target="_blank" rel="noopener" data-i18n="lnkBlog">후기·가이드</a>
+      </div>
+      <div class="vote-row"></div>
+    </article>
+
+    <article class="card" data-id="sea_jebudo">
+      <div class="card-top">
+        <h3 class="place-name" data-i18n="sea_jb_n">[바다 코스 W-1] 제부도 · 전곡항 (망포 최단거리 · 약 55분)</h3>
+        <span class="time-chip" data-i18n="sea_jb_t">케이블카 + 조개구이 + 카페</span>
+      </div>
+      <div class="meta">
+        <div><strong data-i18n="lblPlay">놀거리</strong> <span data-i18n="sea_jb_p1">서해랑 제부도 해상케이블카(주말 09:00–20:00, 발권 19:00 마감 · 일반 왕복 22,000 / 크리스탈 25,000원) + 매바위·제비꼬리길(무료)</span></div>
+        <div><strong data-i18n="lblEat">조개구이</strong> <span data-i18n="sea_jb_p2">제부도 선창횟집(11:00–22:30): 조개구이 기본(2인 50,000 / 3인 75,000) · A코스 리필(3인 120,000) / 조개88(토 ~24:00): 88조개구이 88,000원</span></div>
+        <div><strong data-i18n="lblCafe">뷰 카페</strong> <span data-i18n="sea_jb_p3">해갓(10:00–20:00, 통유리 일몰 뷰 · 크림빵/브런치) / 오솔길정원(금–일 10:00–21:30 · 아메리카노 6,000원 · 소금빵·치즈케이크)</span></div>
+        <div><strong data-i18n="lblPrice">예상 비용</strong> <span data-i18n="sea_jb_cost">1인 약 6~8만 원 (케이블카 2.2~2.5만 + 조개구이 2.5~4만 + 카페 1~1.5만)</span></div>
+        <div><strong data-i18n="lblMove">이동/참고</strong> <span data-i18n="sea_jb_mv">망포동 자차 약 55분 · 케이블카 무료 주차 · 바닷길 물때 사전 확인 권장</span></div>
+      </div>
+      <div class="links">
+        <a class="ext" href="https://www.seohaerang.com/" target="_blank" rel="noopener">🚡 서해랑 케이블카</a>
+        <a class="ext" href="https://jebudosc.com/menu/" target="_blank" rel="noopener">🐚 선창횟집 메뉴</a>
+        <a class="ext" href="https://hamgae.com/place/49100/%EC%A1%B0%EA%B0%9C88/" target="_blank" rel="noopener">🐚 조개88 정보</a>
+        <a class="ext" href="https://m.blog.naver.com/yeonju_heo/224134016581" target="_blank" rel="noopener">☕ 해갓 후기</a>
+        <a class="ext" href="https://m.blog.naver.com/haha5874/224202535846" target="_blank" rel="noopener">☕ 오솔길정원 후기</a>
+      </div>
+      <div class="vote-row"></div>
+    </article>
+
+    <article class="card" data-id="sea_oido">
+      <div class="card-top">
+        <h3 class="place-name" data-i18n="sea_oi_n">[바다 코스 W-2] 오이도 · 시화나래 (망포 약 55분)</h3>
+        <span class="time-chip" data-i18n="sea_oi_t">달전망대 + 조개구이 + 카페</span>
+      </div>
+      <div class="meta">
+        <div><strong data-i18n="lblPlay">놀거리</strong> <span data-i18n="sea_oi_p1">시화나래 달전망대(매일 10:00–20:00, 입장·주차 무료) + 오이도 빨간등대·노을 산책(무료)</span></div>
+        <div><strong data-i18n="lblEat">조개구이</strong> <span data-i18n="sea_oi_p2">조개88 오이도본점(11:00–24:00): 88조개구이 소 69,900원 · 해물라면 12,000원 · 키조개 크림파스타 / 청춘조개포차(토 ~02:00, ★4.8)</span></div>
+        <div><strong data-i18n="lblCafe">뷰 카페</strong> <span data-i18n="sea_oi_p3">로아커피 오이도(주말 10:00–21:00, 1~3층 통창 오션뷰, ★4.8) / 오이도전망대카페(주말 10:00–22:00, 갯벌 전망)</span></div>
+        <div><strong data-i18n="lblPrice">예상 비용</strong> <span data-i18n="sea_oi_cost">1인 약 4~5.5만 원 (전망대 무료 + 조개구이 2.8~4만 + 카페 1~1.5만)</span></div>
+        <div><strong data-i18n="lblMove">이동/참고</strong> <span data-i18n="sea_oi_mv">망포동 자차 약 55분 · 달전망대는 만조·일몰 시간대 추천</span></div>
+      </div>
+      <div class="links">
+        <a class="ext" href="https://www.kwater.or.kr/website/mtlight/sub02_03.do" target="_blank" rel="noopener">🗼 달전망대 안내</a>
+        <a class="ext" href="https://m.blog.naver.com/waguwagu__/224280621193" target="_blank" rel="noopener">🐚 조개88 후기</a>
+        <a class="ext" href="https://map.naver.com/p/search/%EC%B2%AD%EC%B6%98%EC%A1%B0%EA%B0%9C%ED%8F%AC%EC%B0%A8%20%EC%98%A4%EC%9D%B4%EB%8F%84%EB%B3%B8%EC%A0%90/place/1404318283?c=15.00,0,0,0,dh&amp;placePath=/home&amp;isCorrectAnswer=true" target="_blank" rel="noopener">🐚 청춘조개포차</a>
+        <a class="ext" href="https://cafe.naver.com/viewoidocafe" target="_blank" rel="noopener">☕ 오이도전망대카페</a>
       </div>
       <div class="vote-row"></div>
     </article>
@@ -415,6 +503,47 @@
       </div>
       <div class="vote-row"></div>
     </article>
+
+    <article class="card" data-id="sea_yeongjong">
+      <div class="card-top">
+        <h3 class="place-name" data-i18n="sea_yj_n">[바다 코스 W-3] 영종도 · 을왕리 (인천투어 추천 풀패키지)</h3>
+        <span class="time-chip" data-i18n="sea_yj_t">레일바이크 + 3단 조개 + 절벽카페</span>
+      </div>
+      <div class="meta">
+        <div><strong data-i18n="lblPlay">놀거리</strong> <span data-i18n="sea_yj_p1">영종씨사이드 레일바이크(동절기 09:00–17:00, 발권 16:00 마감 · 왕복 5.6km 바다뷰) + 왕산·마시안해변</span></div>
+        <div><strong data-i18n="lblEat">조개구이</strong> <span data-i18n="sea_yj_p2">청춘조개 을왕리본점(금·토 ~01:00 · 네이버 ★4.87): 3단 가리비타워 · 꽃게구이/찜 38,000원 · 해물라면 셀프바 무한리필</span></div>
+        <div><strong data-i18n="lblCafe">뷰 카페</strong> <span data-i18n="sea_yj_p3">엠클리프(주말 10:00–22:00, 절벽 위 일몰 테라스): 선셋에이드 · 서쪽 밤바다 · 공주 밤 꿀밤 라떼 · 클리프 코르타도(9,000원)</span></div>
+        <div><strong data-i18n="lblPrice">예상 비용</strong> <span data-i18n="sea_yj_cost">1인 약 5.5~7.5만 원 (레일바이크 별도 + 조개구이 3.5~5만 + 카페 1~1.5만)</span></div>
+        <div><strong data-i18n="lblMove">이동/참고</strong> <span data-i18n="sea_yj_mv">망포동 자차 약 85분 · 외국인 친구 만족도 최고 코스!</span></div>
+      </div>
+      <div class="links">
+        <a class="ext" href="https://itour.incheon.go.kr/thmtour/thmtour/detail.do?cotId=ITA25041815500157936" target="_blank" rel="noopener">🚴 인천투어 풀코스</a>
+        <a class="ext" href="https://www.siksinhot.com/theme/magazine/7191" target="_blank" rel="noopener">🐚 을왕리 맛집 TOP5</a>
+        <a class="ext" href="https://www.newsfreezone.co.kr/news/articleView.html?idxno=649350" target="_blank" rel="noopener">☕ 엠클리프 리뷰</a>
+      </div>
+      <div class="vote-row"></div>
+    </article>
+
+    <article class="card" data-id="sea_taean">
+      <div class="card-top">
+        <h3 class="place-name" data-i18n="sea_ta_n">[바다 코스 W-4] 태안 안면도 · 꽃지해변 (서해 3대 일몰)</h3>
+        <span class="time-chip" data-i18n="sea_ta_t">낙조·포구 + 조개구이 + 정원카페</span>
+      </div>
+      <div class="meta">
+        <div><strong data-i18n="lblPlay">놀거리</strong> <span data-i18n="sea_ta_p1">꽃지해수욕장 할미·할아비바위 낙조 &amp; 꽃다리 산책(무료) + 백사장항 대하랑꽃게랑 인도교</span></div>
+        <div><strong data-i18n="lblEat">조개구이</strong> <span data-i18n="sea_ta_p2">방포항 회타운조개구이(09:00–20:00) / 대양횟집(회+조개찜·게국지 세트) / 꽃지원조꽃게집(게국지 2인 80,000원, ★4.66)</span></div>
+        <div><strong data-i18n="lblCafe">뷰 카페</strong> <span data-i18n="sea_ta_p3">트레블브레이크커피(10:00–20:00, ★4.75): 인절미/녹차 약과빙수 21,000원 · 피자 / 투썸 아일랜드리솜(금–토 ~21:00) / 카페아일</span></div>
+        <div><strong data-i18n="lblPrice">예상 비용</strong> <span data-i18n="sea_ta_cost">1인 약 5.5~8만 원 (일몰 무료 + 해산물/게국지 3.5~5.5만 + 카페 1.2~2만)</span></div>
+        <div><strong data-i18n="lblMove">이동/참고</strong> <span data-i18n="sea_ta_mv">망포동 자차 약 1시간 50분~2시간 · 일몰 1시간 전 도착 추천</span></div>
+      </div>
+      <div class="links">
+        <a class="ext" href="https://koreatripmap.com/taean.html" target="_blank" rel="noopener">🌅 태안 가이드</a>
+        <a class="ext" href="https://www.resom.co.kr/island/facility/food.asp?tab=1" target="_blank" rel="noopener">☕ 아일랜드 리솜</a>
+        <a class="ext" href="https://eatrank.co.kr/%ED%83%9C%EC%95%88-%EC%98%A4%EC%85%98%EB%B7%B0-%EC%B9%B4%ED%8E%98" target="_blank" rel="noopener">☕ 태안 카페 순위</a>
+        <a class="ext" href="tel:041-674-3399" data-i18n="lnkCall">회타운 전화</a>
+      </div>
+      <div class="vote-row"></div>
+    </article>
   </section>
 
   <!-- 1/4 (Mon) -->
@@ -460,23 +589,6 @@
       <div class="vote-row"></div>
     </article>
 
-    <article class="card" data-id="d4_seoul24">
-      <div class="card-top">
-        <h3 class="place-name" data-i18n="d4_s3_n">서울24시감자탕해장국 본점 (망포동)</h3>
-        <span class="time-chip">24시간 · ★3.8 (1,405)</span>
-      </div>
-      <div class="meta">
-        <div><strong data-i18n="lblHours">운영/BT</strong> <span data-i18n="d4_s3_h">매일 24시간 영업 (BT 없음)</span></div>
-        <div><strong data-i18n="lblFeat">대표 메뉴</strong> <span data-i18n="d4_s3_m">감자탕 전골 · 뼈해장국 (언제 가도 열려 있음)</span></div>
-        <div><strong data-i18n="lblPrice">예상 비용</strong> <span data-i18n="d4_s3_p">1인 약 1.2~1.8만 원</span></div>
-        <div><strong data-i18n="lblMove">이동</strong> <span data-i18n="d4_s3_mv">망포동 (집 근처 도보/버스)</span></div>
-      </div>
-      <div class="links">
-        <a class="ext" href="https://maps.google.com/?cid=13294262525467618145&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener">Google Maps</a>
-        <a class="ext" href="https://place.map.kakao.com/8367666" target="_blank" rel="noopener">Kakao Map</a>
-      </div>
-      <div class="vote-row"></div>
-    </article>
   </section>
 
   <!-- 1/5 (Tue) -->
@@ -558,12 +670,45 @@
     </article>
   </section>
 
-  <!-- 1/6 (Wed) -->
+  <!-- 1/6 (Wed) - Departure Day -->
   <section class="day-section" data-day="d6">
     <div class="day-head">
-      <h2 class="day-title" data-i18n="d6_title">1/6(수) · 월차 서울 핵심 데이 (성수·안국·간장게장·바 참)</h2>
-      <span class="day-tag" data-i18n="tagDayOff">함께 · 월차</span>
+      <h2 class="day-title" data-i18n="d6_dep_title">1/6(수) · 귀국일 (KE2029 · 인천 T2 16:20 출발)</h2>
+      <span class="day-tag" data-i18n="tagDepart">출국</span>
     </div>
+    <article class="card" data-id="d6_flight">
+      <div class="card-top">
+        <h3 class="place-name" data-i18n="d6_fl_n">✈️ 대한항공 KE2029 귀국 (ICN T2 → TPE)</h3>
+        <span class="time-chip">16:20 → 18:10</span>
+      </div>
+      <div class="warn" data-i18n="d6_fl_w">변경 반영: 1/7이 아닌 1/6(수) 16:20 출발! 국제선 T2 수속·보안검색 여유를 위해 늦어도 13:50~14:00 공항 도착 권장(망포동 11:40~12:00 출발).</div>
+      <div class="meta">
+        <div><strong data-i18n="lblFeat">항공편</strong> <span data-i18n="d6_fl_m">입국 1/1(금) KE2028 TPE 17:05 → ICN T2 20:30 · 출국 1/6(수) KE2029 ICN T2 16:20 → TPE 18:10</span></div>
+        <div><strong data-i18n="lblMove">공항 이동</strong> <span data-i18n="d6_fl_mv">공항버스(망포역/영통) 약 80~100분 · 택시/자차 약 60~80분</span></div>
+      </div>
+      <div class="vote-row"></div>
+    </article>
+
+    <article class="card" data-id="d6_morning">
+      <div class="card-top">
+        <h3 class="place-name" data-i18n="d6_mo_n">오전 짐 정리 · 가벼운 브런치/기념품 쇼핑</h3>
+        <span class="time-chip">09:30–11:30</span>
+      </div>
+      <div class="meta">
+        <div><strong data-i18n="lblFeat">추천</strong> <span data-i18n="d6_mo_m">망포/영통 근처 카페·마트(이마트트레이더스 등) 마지막 쇼핑 후 11:40~12:00 공항 출발</span></div>
+        <div><strong data-i18n="lblMove">참고</strong> <span data-i18n="d6_mo_mv">기존 1/6(수) 서울 오후·저녁 코스는 아래 '서울 후보' 탭으로 이동했어요. 월차 날짜를 바꾸면 그날로 옮겨 진행할 수 있어요.</span></div>
+      </div>
+      <div class="vote-row"></div>
+    </article>
+  </section>
+
+  <!-- Seoul Candidates (Moved from 1/6 due to departure) -->
+  <section class="day-section" data-day="seoul">
+    <div class="day-head">
+      <h2 class="day-title" data-i18n="d6_title">서울 핵심 후보 (날짜 이동 필요 · 기존 1/6 예정)</h2>
+      <span class="day-tag" data-i18n="tagMoveNeed">날짜 조정</span>
+    </div>
+    <div class="warn" data-i18n="seoul_warn">1/6(수) 16:20 출발로 이날 오후·저녁 서울 일정은 불가해요. 아래 후보 중 가고 싶은 곳을 고르면 주말·월·화 중으로 다시 배치할게요!</div>
     <article class="card" data-id="d6_seongsu">
       <div class="card-top">
         <h3 class="place-name" data-i18n="d6_s1_n">성수 팝업 + 대림창고 / 어니언 안국</h3>
@@ -763,29 +908,13 @@
 
   </section>
 
-  <!-- 1/7 (Thu) -->
-  <section class="day-section" data-day="d7">
-    <div class="day-head">
-      <h2 class="day-title" data-i18n="d7_title">1/7(목) · 출국일</h2>
-      <span class="day-tag" data-i18n="tagDepart">출국</span>
-    </div>
-    <article class="card" data-id="d7_home">
-      <div class="card-top">
-        <h3 class="place-name" data-i18n="d7_s1_n">짐 정리 및 인천공항 이동</h3>
-        <span class="time-chip" data-i18n="d7_s1_t">항공편 확인 대기</span>
-      </div>
-      <div class="meta">
-        <div><strong data-i18n="lblMove">이동</strong> <span data-i18n="d7_s1_mv">공항버스(망포역/영통) 약 80~100분 · 시간대 확정 후 배차 안내</span></div>
-      </div>
-      <div class="vote-row"></div>
-    </article>
-  </section>
-
   <section class="summary-box">
-    <h2 data-i18n="sumTitle">📝 친구 의견 요약 복사</h2>
+    <h2 data-i18n="sumTitle">📝 의견 보내기 / 요약 복사</h2>
+    <input type="text" id="senderName" placeholder="보내는 분 이름 (예: Jenny / Frances)" style="width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid var(--border);border-radius:10px;font-size:14px;margin-bottom:8px;background:#fff;" />
     <textarea class="summary-area" id="summaryArea" readonly></textarea>
     <div class="btn-row">
-      <button class="primary-btn" id="copyBtn" data-i18n="btnCopy">의견 요약 복사</button>
+      <button class="primary-btn" id="sendEmailBtn" data-i18n="btnSendEmail">📧 메일로 보내기</button>
+      <button class="ghost-btn" id="copyBtn" data-i18n="btnCopy">의견 요약 복사</button>
       <button class="ghost-btn" id="resetBtn" data-i18n="btnReset">선택 초기화</button>
       <button class="ghost-btn hidden" id="confirmResetBtn" style="color:var(--warn-tx);border-color:var(--warn-tx);" data-i18n="btnConfirmReset">정말 지울까요?</button>
     </div>
@@ -802,17 +931,28 @@
   var I18N = {
     ko: {
       title: "🇹🇼 Jenny & Frances 한국 여행 보드",
-      subtitle: "2027.1.2(토) – 1.7(목) · 주말·월차 근교·서울 / 평일(월·화) 망포·수원 로컬 & 포차",
+      subtitle: "2027.1.1(금) – 1.6(수) · 입국 1/1(금) KE2028 ICN T2 20:30 · 출국 1/6(수) KE2029 ICN T2 16:20",
       howTo: "각 장소의 운영시간·브레이크타임·예상 비용을 확인하고 좋아요·변경 요청·패스를 누른 뒤, 맨 아래 '의견 요약 복사'로 보내주세요.",
-      c_d2: "1/2 양평 축제", c_d3: "1/3 스파·한우", c_d4: "1/4 수원 로컬", c_d5: "1/5 굴전·대게", c_d6: "1/6 월차 서울", c_pocha: "수원 포차(추가)", c_tot: "1인 예상 합계 (교통·쇼핑·대게 시세 제외)",
-      tabAll: "전체",
-      tagTogether: "함께 · 자차", tagFriends: "친구 둘 · 집 근처", tagMix: "낮: 친구 둘 / 밤: 함께", tagDayOff: "함께 · 월차", tagDepart: "출국",
+      c_d2: "1/2 양평 축제", c_d3: "1/3 스파·한우", c_d4: "1/4 수원 로컬", c_d5: "1/5 굴전·대게", c_d6: "1/6 귀국", c_pocha: "수원 포차(추가)", c_tot: "1인 예상 합계 (교통·쇼핑·대게 시세 제외)",
+      tabAll: "전체", tabD1: "1/1(금) 야식", tabD6: "1/6(수) 출국", tabSeoul: "서울 후보",
+      tagTogether: "함께 · 자차", tagFriends: "친구 둘 · 집 근처", tagMix: "낮: 친구 둘 / 밤: 함께", tagDayOff: "함께 · 월차", tagDepart: "출국", tagMoveNeed: "날짜 조정", tagNight: "도착 · 야식",
+      d1_title: "1/1(금) · 입국 & 도착 야식 추천 (KE2028 · T2 20:30)",
+      d1_warn: "20:30 인천 T2 착륙 → 입국수속·픽업 후 망포동 약 22:15~22:45 도착 예상! 1/1 신정이라 출발 전 전화로 영업 여부를 한 번 확인하세요.",
+      seoul_warn: "1/6(수) 16:20 출발로 이날 오후·저녁 서울 일정은 불가해요. 아래 후보 중 가고 싶은 곳을 고르면 주말·월·화 중으로 다시 배치할게요!",
+      d6_dep_title: "1/6(수) · 귀국일 (KE2029 · 인천 T2 16:20 출발)",
+      d6_fl_n: "✈️ 대한항공 KE2029 귀국 (ICN T2 → TPE)",
+      d6_fl_w: "변경 반영: 1/7이 아닌 1/6(수) 16:20 출발! 국제선 T2 수속·보안검색 여유를 위해 늦어도 13:50~14:00 공항 도착 권장(망포동 11:40~12:00 출발).",
+      d6_fl_m: "입국 1/1(금) KE2028 TPE 17:05 → ICN T2 20:30 · 출국 1/6(수) KE2029 ICN T2 16:20 → TPE 18:10",
+      d6_fl_mv: "공항버스(망포역/영통) 약 80~100분 · 택시/자차 약 60~80분",
+      d6_mo_n: "오전 짐 정리 · 가벼운 브런치/기념품 쇼핑",
+      d6_mo_m: "망포/영통 근처 카페·마트(이마트트레이더스 등) 마지막 쇼핑 후 11:40~12:00 공항 출발",
+      d6_mo_mv: "기존 1/6(수) 서울 오후·저녁 코스는 아래 '서울 후보' 탭으로 이동했어요. 월차 날짜를 바꾸면 그날로 옮겨 진행할 수 있어요.",
       lblFeat: "체험/메뉴", lblHours: "운영/BT", lblPrice: "예상 비용", lblMove: "이동",
       lnkOfficial: "공식 사이트", lnkBlog: "블로그·후기", lnkRefBlog: "참고 블로그 (2026.12)", lnkPopup: "1월 팝업 정리", lnkCall: "전화 예약", lnkPocha1: "대포집 후기", lnkPocha2: "천막집 메뉴",
       d2_title: "1/2(토) · 양평 겨울 빙송어축제 (근교)",
       d2_s1_n: "양평 수미마을 빙송어축제", d2_s1_t: "낮 코스", d2_s1_m: "실내 돔 송어·빙어낚시, 얼음썰매, 딸기 수확 체험", d2_s1_p: "실내돔 10,000원 / 딸기 7,000원 / 간식 별도", d2_s1_mv: "망포동 자차 약 88분 (90.6km)",
       d3_s2_h: "매일 12:00–22:00 (BT 없음 · L/O 21:30)", d3_s3_h: "매일 11:00–22:00 (BT 없음)",
-      d4_s1_h: "매일 10:00–21:00 (BT 없음 · L/O 20:30)", d4_s2_h: "월–금 11:00–22:00 · 토–일 10:00–22:00 (BT 없음)", d4_s3_h: "매일 24시간 영업 (BT 없음)",
+      d4_s1_h: "매일 10:00–21:00 (BT 없음 · L/O 20:30)", d4_s2_h: "월–금 11:00–22:00 · 토–일 10:00–22:00 (BT 없음)", d4_s3_h: "매일 24시간 영업 (연중무휴 · BT 없음 · 1/1 신정은 전화 확인 권장)",
       d5_s1_h: "매일 11:00–22:00 (방문 전 BT 확인 권장)", d5_s2_h: "박만배 매일 11:00–22:00 · 남도 매일 11:00–21:30 (모두 BT 없음)", d5_s4_h: "대포집 매일 17:00–03:00 (BT 없음) · 천막집 저녁~심야 (0507-1477-4468)",
       d6_s1_h: "대림창고 매일 11:00–22:00 · 어니언 안국 평일 07:00–22:00/주말 09:00–22:00 (BT 없음)", d6_s2_h: "월–토 12:00–20:00 (BT 15:30–17:00 · 일요일 휴무)", d6_s3_h: "수–월 18:00–01:00 (BT 없음 · 화요일 휴무)",
       d3_title: "1/3(일) · 하남 찜질스파 + 망포 한우 구이",
@@ -822,13 +962,14 @@
       d4_title: "1/4(월) · 망포·수원 로컬 데이 (친구 둘이서)",
       d4_s1_n: "수원삼계탕 (원천동 · 영통)", d4_s1_m: "진한 한방 삼계탕 · 산삼배양근 삼계탕", d4_s1_p: "1인 약 1.7~2만 원", d4_s1_mv: "망포동에서 택시 약 10~15분",
       d4_s2_n: "정지영커피로스터즈 장안문점 (행궁동)", d4_s2_m: "수원화성 장안문 성곽뷰 · 코코넛커피(7,000원)", d4_s2_p: "1인 약 1~1.5만 원", d4_s2_mv: "수원삼계탕에서 택시 약 15분 (행궁동 산책)",
-      d4_s3_n: "서울24시감자탕해장국 본점 (망포동)", d4_s3_m: "감자탕 전골 · 뼈해장국 (언제 가도 열려 있음)", d4_s3_p: "1인 약 1.2~1.8만 원", d4_s3_mv: "망포동 (집 근처 도보/버스)",
+      d4_s3_n: "노대감감자탕 매탄본점 (추천 야식 · 1988년 노포)", d4_s3_m: "뼈다귀감자탕(소 29,000/중 34,000/대 39,000) · 묵은지뼈찜(소 30,000~) · 뼈해장국(9,000원)", d4_s3_p: "1인 약 1.2~1.8만 원 (포장·배달 가능)", d4_s3_mv: "영통구 산남로 2 (매탄동) · 031-293-5070 · 전용 주차장 없음",
       d5_title: "1/5(화) · 굴전 + 선창수산 대게찜 & 수원 포차",
       d5_s1_n: "김명자낙지마당 영통점 (굴전 포함 정식)", d5_s1_t: "점심 추천", d5_s1_m: "매생이굴국밥 정식 · 돌솥굴밥 정식 (고소한 굴전+달걀찜 포함)", d5_s1_p: "1인 15,000원", d5_s1_mv: "영통구 매영로 416 (집 근처)",
       d5_s2_n: "[대안] 박만배아리랑보쌈 영통점 / 남도(망포역)", d5_s2_t: "단품 굴전", d5_s2_m: "박만배: 통영굴전 17,000원 · 남도(블루리본): 겨울 굴전 30,000원 + 간장게장 40,000원", d5_s2_p: "1인 약 2~3.5만 원", d5_s2_mv: "망포역·영통 권역 도보/택시 10분 이내",
+      d5_bd_n: "빈대떡신사 권선동점 (추천 야식 · 겨울 굴전)", d5_bd_t: "16:00–01:00 · 일 휴무", d5_bd_h: "월–토 16:00–01:00 (일요일 휴무 · 금요일 야식/포장 OK)", d5_bd_m: "겨울 계절 굴전(18,000원) · 굴무침(23,000원) · 굴탕(25,000원) · 모둠전(25,000원) · 녹두빈대떡(14,000원)", d5_bd_p: "1인 약 1.5~2.5만 원 (수원페이 가능)", d5_bd_mv: "권선구 세권로304번길 44 삼성프라자 104호 (매탄권선역 도보 7분) · 031-238-7901",
       d5_s3_n: "선창수산 대게찜 집 파티", d5_s3_t: "퇴근 후 저녁", d5_s3_w: "주의: 대게 코너(초록수산) 평일 18:00 마감! 낮에 031-238-2990으로 미리 예약·픽업하세요.", d5_s3_m: "제철 대게찜 포장 + 집에서 편하게 파티", d5_s3_p: "당일 시세 (예약 시 확인)", d5_s3_mv: "화성시 태안로 341-1 (망포역 차로 약 14분 / 9.4km)",
       d5_s4_n: "수원 포차 체험 (인계동 대포집 / 천막집포장마차)", d5_s4_t: "2차 · 밤 코스", d5_s4_m: "대포집(비닐 포차 감성, 17:00~03:00): 꼼장어직화 16,000원·얼큰닭도리탕 29,000원 / 천막집(깔끔한 실내): 콘치즈 7,000원·꽃게탕 35,000원", d5_s4_p: "1인 약 2~3만 원", d5_s4_mv: "망포동에서 택시 약 10~15분 (인계동 / 수원역 로데오)",
-      d6_title: "1/6(수) · 월차 서울 핵심 데이 (성수·안국·간장게장·바 참)",
+      d6_title: "서울 핵심 후보 (날짜 이동 필요 · 기존 1/6 예정)",
       d6_s1_n: "성수 팝업 + 대림창고 / 어니언 안국", d6_s1_t: "낮 코스", d6_s1_m: "올리브영N 성수·1월 팝업, 대림창고(창고형 카페) 또는 어니언 안국(한옥 카페·팡도르 6,500원)", d6_s1_p: "카페 1인 약 1.3~1.6만 원 (쇼핑 별도)", d6_s1_mv: "망포역→서울숲역 수인분당선 직행 약 74분",
       d6_s2_n: "진미식당 (미쉐린 빕구르망 간장게장)", d6_s2_t: "12:00–20:00 (BT 15:30–17:00)", d6_s2_m: "간장게장 단일 메뉴 (예약 필수 · 수요일 정상 영업)", d6_s2_p: "1인 약 45,000원",
       d6_sp_n: "[선택] 종로3가 포장마차 거리 (1차)", d6_sp_w: "현금 약 5만 원·여권 지참 · '시가'(산오징어 등)는 주문 전 가격 확인 · 주차장 없음(지하철역 화장실 권장) · 청계3가 포차보다 종로3가 메인이 합리적!", d6_sp_m: "2026 타임아웃 '세계에서 가장 멋진 동네' 1위 · 겨울 평일엔 한산해 체험하기 좋음 · 생새우회/골뱅이 25,000 · 산낙지/소라숙회/조기 20,000 · 멍게/감자수제비/군만두 18,000", d6_sp_p: "익선동 한옥마을 · 인사동/쌈지길 · 서순라길 · 종묘 · 낙원악기상가 · 청계천 (도보 연계)", d6_sp_mv: "종로3가역 3·6번 출구 (돈화문로11길) · 바 참까지 택시 약 10분",
@@ -839,29 +980,67 @@
       d6_e3_n: "[전시] DDP 《웨인 티보: 사물의 질서》", d6_e3_h: "DDP 뮤지엄 전시 1관 (종로3가와 인접)", d6_e3_m: "케이크·파이 디저트 정물화 미국 거장 회고전 105점", d6_e3_p: "성인 23,000원 (전날 예매 10% / 현대카드 20% 할인)",
       d6_sh_n: "[공연] 뮤지컬 《레베카》 (충무아트센터)", d6_sh_h: "2027.1.6(수) 마티네 14:30 / 저녁 19:30 (2회차)", d6_sh_m: "김우형·신영숙·옥주현 등 대극장 대표 스릴러 뮤지컬 (종로3가 인근)", d6_sh_p: "A석 9만 / S석 12만 / R석 15만 / VIP석 18만 원",
       d6_f_n: "[행사] 서울윈터페스티벌 밤 산책 (빛초롱·광화문마켓·조각페스티벌)", d6_f_h: "빛초롱축제 18:00–23:00 (~1/31) · 광화문마켓 17:30–22:00 (~1/10) · 서울광장 스케이트장 10:00–21:30 (1,000원)", d6_f_m: "청계천 한지등·광화문 마켓·열린송현 조각페스티벌·광화문 빛 조형물 (※ 미디어파사드는 1/3 종료)", d6_f_p: "관람 무료 (스케이트장 1,000원 · 마켓 간식 별도)",
-      tabSpa: "♨️ 불가마", spa_title: "♨️ 스페셜 선택 블록 · 전통 참숯가마(불가마)", tagPick: "원할 때 쏙!",
+      tabSpa: "♨️ 불가마", tabSea: "🌊 바다·조개구이", spa_title: "♨️ 스페셜 선택 블록 · 전통 참숯가마(불가마)", tagPick: "원할 때 쏙!",
+      lblPlay: "놀거리", lblEat: "조개구이", lblCafe: "뷰 카페",
+      sea_title: "🌊 주말 바다·조개구이 풀코스 (놀거리 + 조개구이 + 뷰 카페)",
+      sea_jb_n: "[코스 W-1] 제부도 · 전곡항 (망포 최단거리 · 약 55분)", sea_jb_t: "케이블카 + 조개구이 + 카페",
+      sea_jb_p1: "서해랑 제부도 해상케이블카(주말 09:00–20:00, 발권 19:00 마감 · 일반 왕복 22,000 / 크리스탈 25,000원) + 매바위·제비꼬리길(무료)",
+      sea_jb_p2: "제부도 선창횟집(11:00–22:30): 조개구이 기본(2인 50,000 / 3인 75,000) · A코스 리필(3인 120,000) / 조개88(토 ~24:00): 88조개구이 88,000원",
+      sea_jb_p3: "해갓(10:00–20:00, 통유리 일몰 뷰 · 크림빵/브런치) / 오솔길정원(금–일 10:00–21:30 · 아메리카노 6,000원 · 소금빵·치즈케이크)",
+      sea_jb_cost: "1인 약 6~8만 원 (케이블카 2.2~2.5만 + 조개구이 2.5~4만 + 카페 1~1.5만)",
+      sea_jb_mv: "망포동 자차 약 55분 · 케이블카 무료 주차 · 바닷길 물때 사전 확인 권장",
+      sea_oi_n: "[코스 W-2] 오이도 · 시화나래 (망포 약 55분)", sea_oi_t: "달전망대 + 조개구이 + 카페",
+      sea_oi_p1: "시화나래 달전망대(매일 10:00–20:00, 입장·주차 무료) + 오이도 빨간등대·노을 산책(무료)",
+      sea_oi_p2: "조개88 오이도본점(11:00–24:00): 88조개구이 소 69,900원 · 해물라면 12,000원 · 키조개 크림파스타 / 청춘조개포차(토 ~02:00, ★4.8)",
+      sea_oi_p3: "로아커피 오이도(주말 10:00–21:00, 1~3층 통창 오션뷰, ★4.8) / 오이도전망대카페(주말 10:00–22:00, 갯벌 전망)",
+      sea_oi_cost: "1인 약 4~5.5만 원 (전망대 무료 + 조개구이 2.8~4만 + 카페 1~1.5만)",
+      sea_oi_mv: "망포동 자차 약 55분 · 달전망대는 만조·일몰 시간대 추천",
+      sea_yj_n: "[코스 W-3] 영종도 · 을왕리 (인천투어 추천 풀패키지)", sea_yj_t: "레일바이크 + 3단 조개 + 절벽카페",
+      sea_yj_p1: "영종씨사이드 레일바이크(동절기 09:00–17:00, 발권 16:00 마감 · 왕복 5.6km 바다뷰) + 왕산·마시안해변",
+      sea_yj_p2: "청춘조개 을왕리본점(금·토 ~01:00 · 네이버 ★4.87): 3단 가리비타워 · 꽃게구이/찜 38,000원 · 해물라면 셀프바 무한리필",
+      sea_yj_p3: "엠클리프(주말 10:00–22:00, 절벽 위 일몰 테라스): 선셋에이드 · 서쪽 밤바다 · 공주 밤 꿀밤 라떼 · 클리프 코르타도(9,000원)",
+      sea_yj_cost: "1인 약 5.5~7.5만 원 (레일바이크 별도 + 조개구이 3.5~5만 + 카페 1~1.5만)",
+      sea_yj_mv: "망포동 자차 약 85분 · 외국인 친구 만족도 최고 코스!",
+      sea_ta_n: "[코스 W-4] 태안 안면도 · 꽃지해변 (서해 3대 일몰)", sea_ta_t: "낙조·포구 + 조개구이 + 정원카페",
+      sea_ta_p1: "꽃지해수욕장 할미·할아비바위 낙조 & 꽃다리 산책(무료) + 백사장항 대하랑꽃게랑 인도교",
+      sea_ta_p2: "방포항 회타운조개구이(09:00–20:00) / 대양횟집(회+조개찜·게국지 세트) / 꽃지원조꽃게집(게국지 2인 80,000원, ★4.66)",
+      sea_ta_p3: "트레블브레이크커피(10:00–20:00, ★4.75): 인절미/녹차 약과빙수 21,000원 · 피자 / 투썸 아일랜드리솜(금–토 ~21:00) / 카페아일",
+      sea_ta_cost: "1인 약 5.5~8만 원 (일몰 무료 + 해산물/게국지 3.5~5.5만 + 카페 1.2~2만)",
+      sea_ta_mv: "망포동 자차 약 1시간 50분~2시간 · 일몰 1시간 전 도착 추천",
       opt_unbae_n: "[블록 E-1] 용인 운배마루 숯가마 (불가마 + 3초 초벌 삼겹살)", opt_unbae_h: "숯가마 08:00–23:55 · 식당 12:00–20:00 (BT 15:00–16:00 · L/O 19:00)", opt_unbae_m: "1,500℃ 참숯 4단계 찜질 + 화로 고구마 + 3초 초벌 삼겹살 (MBC/KBS 방영)", opt_unbae_p: "입장 18,000원 · 삼겹살(200g) 16,000~18,000원", opt_unbae_mv: "용인 처인구 양지면 (망포동 자차 약 35~45분) · 031-334-2009",
       opt_fk_n: "[블록 E-2] 용인 숲속숯가마 (기흥 · 삼겹살 + 림프 마사지)", opt_fk_h: "월·목–일 24시간 · 화 ~21:00 · 수 07:30–24:00 (BT 없음)", opt_fk_m: "참숯 불가마 + 내부 식당 삼겹살 + 림프 마사지/쑥뜸방 (가족룸 5만 원)", opt_fk_p: "주간 20,000원 · 전신 마사지 60분 80,000원 (예약 필수)", opt_fk_mv: "용인 기흥구 상하동 (망포동 자차 약 20~25분) · 031-281-5252",
       opt_ez_n: "[블록 E-3] 수원 효소찜질 (내몸에효소욕 인계 / 스파온기숲 광교)", opt_ez_h: "내몸에효소욕 09:00–18:30 (수 휴무) · 스파온기숲 화–금 10:00–20:00 / 주말 10:00–18:00 (월·첫째 일 휴무)", opt_ez_m: "편백·효소 발열 찜질로 독소 배출 & 피로 회복 (사전 전화 예약 권장)", opt_ez_p: "내몸에효소욕 1회 35,000원 (★4.98) · 스파온기숲 66,000원", opt_ez_mv: "망포동에서 택시 약 10~15분",
       d7_title: "1/7(목) · 출국일", d7_s1_n: "짐 정리 및 인천공항 이동", d7_s1_t: "항공편 확인 대기", d7_s1_mv: "공항버스(망포역/영통) 약 80~100분 · 시간대 확정 후 배차 안내",
       vOk: "👍 좋아요", vChg: "🔄 변경 요청", vPass: "⏭️ 패스", memoPh: "메모/희망사항 입력...",
-      sumTitle: "📝 친구 의견 요약 복사", btnCopy: "의견 요약 복사", btnReset: "선택 초기화", btnConfirmReset: "정말 지울까요?",
+      sumTitle: "📝 의견 보내기 / 요약 복사", namePh: "보내는 분 이름 (예: Jenny / Frances)", btnSendEmail: "📧 메일로 보내기", btnCopy: "의견 요약 복사", btnReset: "선택 초기화", btnConfirmReset: "정말 지울까요?",
+      sending: "솔잎 님 메일로 전송 중...", sentOk: "전송 완료! 솔잎 님 메일로 의견이 전달됐어요. (최초 1회는 솔잎 님 메일함 인증 클릭 후 수신돼요)", sentFail: "전송 실패! '의견 요약 복사'로 라인에 붙여넣어 보내 주세요.",
       copied: "복사 완료! 카톡/라인에 그대로 붙여넣어 보내 주세요.", emptySum: "아직 선택하거나 적은 의견이 없어요.",
       foot: "※ 모든 선택과 메모는 이 기기 브라우저에 저장됩니다. 친구에게 보낼 때는 이 .html 파일을 전달해 주세요."
     },
     zh: {
       title: "🇹🇼 Jenny & Frances 韓國旅遊看板",
-      subtitle: "2027.1.2(六) – 1.7(四) · 週末/休假：郊區與首爾 / 平日(一、二)：網浦・水原在地美食＆布帳馬車",
+      subtitle: "2027.1.1(五) – 1.6(三) · 去程 1/1(五) KE2028 ICN T2 20:30 · 回程 1/6(三) KE2029 ICN T2 16:20",
       howTo: "在每個景點點選喜歡、想調整或略過並填寫備註，最後到最下方點「複製意見摘要」傳回即可。",
-      c_d2: "1/2 楊平慶典", c_d3: "1/3 汗蒸幕・韓牛", c_d4: "1/4 水原在地", c_d5: "1/5 牡蠣煎餅・松葉蟹", c_d6: "1/6 休假首爾", c_pocha: "水原布帳馬車", c_tot: "每人預估合計（不含交通・購物・松葉蟹時價）",
-      tabAll: "全部",
-      tagTogether: "一起 · 開車", tagFriends: "朋友兩人 · 住處附近", tagMix: "白天：朋友兩人 / 晚上：一起", tagDayOff: "一起 · 休假", tagDepart: "回國",
+      c_d2: "1/2 楊平慶典", c_d3: "1/3 汗蒸幕・韓牛", c_d4: "1/4 水原在地", c_d5: "1/5 牡蠣煎餅・松葉蟹", c_d6: "1/6 回國", c_pocha: "水原布帳馬車", c_tot: "每人預估合計（不含交通・購物・松葉蟹時價）",
+      tabAll: "全部", tabD1: "1/1(五) 宵夜", tabD6: "1/6(三) 回國", tabSeoul: "首爾候選",
+      tagTogether: "一起 · 開車", tagFriends: "朋友兩人 · 住處附近", tagMix: "白天：朋友兩人 / 晚上：一起", tagDayOff: "一起 · 休假", tagDepart: "回國", tagMoveNeed: "需調整日期", tagNight: "抵達 · 宵夜",
+      d1_title: "1/1(五) · 抵達與推薦宵夜（KE2028 · T2 20:30）",
+      d1_warn: "20:30 抵達仁川 T2 → 入境與接機後預計 22:15~22:45 回到網浦！元旦建議出發前先致電確認營業。",
+      seoul_warn: "由於 1/6(三) 16:20 班機返台，當天下午與晚間的首爾行程無法進行。請勾選想去的地點，我們再幫您移到週末或週一、二！",
+      d6_dep_title: "1/6(三) · 返台日（KE2029 · 仁川 T2 16:20 起飛）",
+      d6_fl_n: "✈️ 大韓航空 KE2029 返台（ICN T2 → TPE）",
+      d6_fl_w: "已更新航班：改為 1/6(三) 16:20 起飛！建議 13:50~14:00 抵達 T2 航廈（11:40~12:00 從網浦出發）。",
+      d6_fl_m: "去程 1/1(五) KE2028 TPE 17:05 → ICN T2 20:30 · 回程 1/6(三) KE2029 ICN T2 16:20 → TPE 18:10",
+      d6_fl_mv: "機場巴士（網浦/靈通）約 80~100分鐘 · 計程車/開車約 60~80分鐘",
+      d6_mo_n: "上午整理行李・輕鬆早午餐/伴手禮採買",
+      d6_mo_m: "在網浦/靈通附近咖啡廳或賣場最後採買，11:40~12:00 出發前往機場",
+      d6_mo_mv: "原訂 1/6(三) 首爾行程已移至下方「首爾候選」分頁，確認休假日後可重新安排。",
       lblFeat: "體驗/菜單", lblHours: "營業/午休", lblPrice: "預估費用", lblMove: "交通",
       lnkOfficial: "官方網站", lnkBlog: "食記/攻略", lnkRefBlog: "參考部落格 (2026.12)", lnkPopup: "1月快閃店", lnkCall: "電話預約", lnkPocha1: "Daepojip 食記", lnkPocha2: "帳篷屋菜單",
       d2_title: "1/2(六) · 楊平冬季冰釣慶典（郊區）",
       d2_s1_n: "楊平壽米村 冰釣鱒魚慶典", d2_s1_t: "白天行程", d2_s1_m: "室內圓頂釣鱒魚・冰魚、冰上雪橇、採草莓體驗", d2_s1_p: "室內圓頂 10,000韓元 / 採草莓 7,000韓元", d2_s1_mv: "網浦開車約 88分鐘 (90.6km)",
       d3_s2_h: "每日 12:00–22:00（無午休 · 最後點餐 21:30）", d3_s3_h: "每日 11:00–22:00（無午休）",
-      d4_s1_h: "每日 10:00–21:00（無午休 · 最後點餐 20:30）", d4_s2_h: "週一至五 11:00–22:00 · 週末 10:00–22:00（無午休）", d4_s3_h: "每日 24小時營業（無午休）",
+      d4_s1_h: "每日 10:00–21:00（無午休 · 最後點餐 20:30）", d4_s2_h: "週一至五 11:00–22:00 · 週末 10:00–22:00（無午休）", d4_s3_h: "每日 24小時營業（全年無休 · 無午休 · 1/1建議先致電確認）",
       d5_s1_h: "每日 11:00–22:00（建議行前確認午休）", d5_s2_h: "朴萬培 11:00–22:00 · 南道 11:00–21:30（皆無午休）", d5_s4_h: "Daepojip 17:00–03:00（無午休）· 帳篷屋 晚間至深夜 (0507-1477-4468)",
       d6_s1_h: "大林倉庫 11:00–22:00 · Onion 安國 平日 07:00–22:00 / 週末 09:00–22:00（無午休）", d6_s2_h: "週一至六 12:00–20:00（午休 15:30–17:00 · 週日公休）", d6_s3_h: "週三至一 18:00–01:00（無午休 · 週二公休）",
       d3_title: "1/3(日) · 河南汗蒸幕 + 網浦韓牛烤肉",
@@ -871,13 +1050,14 @@
       d4_title: "1/4(一) · 網浦・水原在地日（朋友兩人）",
       d4_s1_n: "水原蔘雞湯（遠川洞・靈通）", d4_s1_m: "濃郁韓方蔘雞湯・山參培養根蔘雞湯", d4_s1_p: "每人約 1.7~2萬韓元", d4_s1_mv: "從網浦搭計程車約 10~15分鐘",
       d4_s2_n: "鄭志英咖啡烘焙坊 長安門店（行宮洞）", d4_s2_m: "水原華城長安門城牆景觀・椰子咖啡(7,000韓元)", d4_s2_p: "每人約 1~1.5萬韓元", d4_s2_mv: "搭計程車約 15分鐘（順遊行宮洞）",
-      d4_s3_n: "首爾24小時馬鈴薯排骨湯 本店（網浦洞）", d4_s3_m: "馬鈴薯排骨湯鍋・排骨醒酒湯（24小時營業）", d4_s3_p: "每人約 1.2~1.8萬韓元", d4_s3_mv: "網浦洞（住處附近步行/公車）",
+      d4_s3_n: "盧大監馬鈴薯排骨湯 梅灘本店（推薦宵夜 · 1988年老店）", d4_s3_m: "馬鈴薯排骨湯(小 29,000/中 34,000/大 39,000) · 陳年泡菜燉排骨(30,000~) · 醒酒湯(9,000)", d4_s3_p: "每人約 1.2~1.8萬韓元（可外帶/外送）", d4_s3_mv: "靈通區山南路 2 · 031-293-5070 · 無專用停車場",
       d5_title: "1/5(二) · 牡蠣煎餅 + 船廠水產松葉蟹＆水原布帳馬車",
       d5_s1_n: "金明子章魚庭園 靈通店（套餐含牡蠣煎餅）", d5_s1_t: "午餐推薦", d5_s1_m: "海藻牡蠣湯飯 / 石鍋牡蠣飯（附牡蠣煎餅＋蒸蛋）", d5_s1_p: "每人 15,000韓元", d5_s1_mv: "靈通區梅靈路 416（住處附近）",
       d5_s2_n: "[備選] 朴萬培菜包肉 靈通店 / 南道(網浦站)", d5_s2_t: "單點牡蠣煎餅", d5_s2_m: "朴萬培：統營牡蠣煎餅 17,000韓元 · 南道(藍絲帶)：冬季牡蠣煎餅 30,000韓元＋醬蟹 40,000韓元", d5_s2_p: "每人約 2~3.5萬韓元", d5_s2_mv: "網浦站・靈通步行/計程車10分內",
+      d5_bd_n: "綠豆煎餅紳士 勸善洞店（推薦宵夜 · 冬季牡蠣煎餅）", d5_bd_t: "16:00–01:00 · 週日公休", d5_bd_h: "週一至六 16:00–01:00（週日公休 · 週五宵夜/外帶OK）", d5_bd_m: "冬季牡蠣煎餅(18,000) · 涼拌牡蠣(23,000) · 牡蠣湯(25,000) · 綜合煎餅(25,000) · 綠豆煎餅(14,000)", d5_bd_p: "每人約 1.5~2.5萬韓元", d5_bd_mv: "勸善區細權路304街44 三星Plaza 104號（梅灘勸善站步行7分）· 031-238-7901",
       d5_s3_n: "船廠水產 清蒸松葉蟹 居家派對", d5_s3_t: "下班後晚餐", d5_s3_w: "注意：松葉蟹攤位（初錄水產）平日 18:00 打烊，請白天先致電 031-238-2990 預訂自取。", d5_s3_m: "外帶當季清蒸松葉蟹在家享用", d5_s3_p: "當日時價（預訂時確認）", d5_s3_mv: "華城市泰安路 341-1（車程約 14分鐘）",
       d5_s4_n: "水原布帳馬車體驗（仁溪洞 Daepojip / 帳篷屋）", d5_s4_t: "續攤 · 夜生活", d5_s4_m: "Daepojip（塑膠帳篷風，17:00~03:00）：直火鰻魚 16,000韓元・辣燉雞 29,000韓元 / 帳篷屋（室內整潔）：起司玉米 7,000韓元・花蟹湯 35,000韓元", d5_s4_p: "每人約 2~3萬韓元", d5_s4_mv: "從網浦搭計程車約 10~15分鐘",
-      d6_title: "1/6(三) · 休假首爾精華日（聖水・安國・醬蟹・Bar Cham）",
+      d6_title: "首爾精華候選（需移至其他日期 · 原 1/6 排程）",
       d6_s1_n: "聖水快閃＋大林倉庫 / Onion 安國", d6_s1_t: "白天行程", d6_s1_m: "Olive Young N 聖水快閃、大林倉庫或 Onion 安國（韓屋咖啡・Pandoro 6,500韓元）", d6_s1_p: "咖啡每人約 1.3~1.6萬韓元（購物另計）", d6_s1_mv: "網浦站→首爾林站 直達約 74分鐘",
       d6_s2_n: "真味食堂（米其林必比登 醬蟹）", d6_s2_t: "12:00–20:00 (午休 15:30–17:00)", d6_s2_m: "醬蟹單一菜單（需預約・週三營業）", d6_s2_p: "每人約 45,000韓元",
       d6_sp_n: "[可選] 鐘路3街布帳馬車街（第1攤）", d6_sp_w: "準備約 5萬現金・護照正本 · 「時價」海鮮請先問價 · 建議用捷運站洗手間 · 鐘路3街主街比清溪3街更實惠！", d6_sp_m: "2026 Time Out「全球最酷街區」第1名 · 冬季平日人較少更適合體驗 · 生蝦/海螺麵 25,000 · 活章魚/螺肉 20,000 · 海鞘/馬鈴薯麵疙瘩/煎餃 18,000", d6_sp_p: "益善洞韓屋村・仁寺洞・西巡邏街・宗廟・樂園樂器商街・清溪川（步行順遊）", d6_sp_mv: "鐘路3街站 3・6號出口 · 距 Bar Cham 計程車約 10分鐘",
@@ -888,29 +1068,67 @@
       d6_e3_n: "[展覽] DDP《Wayne Thiebaud：物之秩序》", d6_e3_h: "DDP 博物館 1館（鄰近鐘路3街）", d6_e3_m: "美國甜點靜物畫大師回顧展 105件", d6_e3_p: "成人 23,000韓元（前日預訂 9折）",
       d6_sh_n: "[演出] 音樂劇《Rebecca 蝴蝶夢》（忠武藝術中心）", d6_sh_h: "2027.1.6(三) 午場 14:30 / 晚場 19:30", d6_sh_m: "韓國頂級卡司大劇場代表作（鄰近鐘路3街）", d6_sh_p: "A席 9萬 / S席 12萬 / R席 15萬 / VIP 18萬韓元",
       d6_f_n: "[活動] 首爾冬季慶典夜遊（首爾燈節・光化門聖誕市集・雕塑節）", d6_f_h: "首爾燈節 18:00–23:00 (~1/31) · 光化門市集 17:30–22:00 (~1/10) · 溜冰場 1,000韓元", d6_f_m: "清溪川韓紙燈・光化門市集・松峴廣場雕塑節（註：光雕秀 1/3 結束）", d6_f_p: "免費參觀（溜冰場 1,000韓元）",
-      tabSpa: "♨️ 炭窯汗蒸", spa_title: "♨️ 特別加選區塊 · 傳統炭窯火汗蒸", tagPick: "自由加選",
+      tabSpa: "♨️ 炭窯汗蒸", tabSea: "🌊 海景烤貝", spa_title: "♨️ 特別加選區塊 · 傳統炭窯火汗蒸", tagPick: "自由加選",
+      lblPlay: "景點活動", lblEat: "烤貝美食", lblCafe: "海景咖啡",
+      sea_title: "🌊 週末海景烤貝全套行程（玩樂＋海景烤貝＋景觀咖啡）",
+      sea_jb_n: "[路線 W-1] 濟扶島・前谷港（距網浦最近・約55分）", sea_jb_t: "纜車＋烤貝＋咖啡廳",
+      sea_jb_p1: "西海浪海上纜車（週末 09:00–20:00，19:00停止售票・一般來回22,000／水晶車廂25,000）＋鷹岩步道",
+      sea_jb_p2: "濟扶島船廠生魚片（11:00–22:30，基本2人50,000／3人75,000）或 貝殼88（週六至24:00）",
+      sea_jb_p3: "Haegat（落地窗夕陽景觀，10:00–20:00）／Osolgil Garden（大型烘焙咖啡，五六日 ~21:30）",
+      sea_jb_cost: "每人約 6~8萬韓元（纜車 2.2~2.5萬 + 烤貝 2.5~4萬 + 咖啡 1~1.5萬）",
+      sea_oi_cost: "每人約 4~5.5萬韓元（觀景台免費 + 烤貝 2.8~4萬 + 咖啡 1~1.5萬）",
+      sea_yj_cost: "每人約 5.5~7.5萬韓元（鐵道腳踏車另計 + 烤貝 3.5~5萬 + 咖啡 1~1.5萬）",
+      sea_ta_cost: "每人約 5.5~8萬韓元（海灘免費 + 海鮮/蟹鍋 3.5~5.5萬 + 咖啡 1.2~2萬）",
+      sea_jb_mv: "網浦開車約 55分鐘 · 免費停車 · 建議先查潮汐開通時間",
+      sea_oi_n: "[路線 W-2] 烏耳島・始華湖（網浦約55分）", sea_oi_t: "月亮觀景台＋烤貝＋咖啡",
+      sea_oi_p1: "始華湖月亮觀景台（每日 10:00–20:00，免費入場停車）＋烏耳島紅燈塔散步",
+      sea_oi_p2: "青春烤貝布帳馬車 烏耳島本店（週六 ~02:00，★4.8）／貝殼88 烏耳島（小份69,900）",
+      sea_oi_p3: "Roa Coffee（週末 10:00–21:00，3層樓海景，★4.8）／烏耳島觀景台咖啡",
+      sea_oi_mv: "網浦開車約 55分鐘 · 推薦滿潮或日落時段",
+      sea_yj_n: "[路線 W-3] 永宗島・乙旺里（仁川旅遊官方推薦）", sea_yj_t: "海景鐵道腳踏車＋3層烤貝＋懸崖咖啡",
+      sea_yj_p1: "永宗海濱鐵道腳踏車（冬季 09:00–17:00，16:00停止售票・來回5.6km海景）",
+      sea_yj_p2: "青春烤貝 乙旺里本店（五六 ~01:00，★4.87・3層扇貝塔＋海鮮泡麵自助吧）",
+      sea_yj_p3: "M.Cliff 懸崖咖啡（週末 10:00–22:00・招牌日落氣泡飲）",
+      sea_yj_mv: "網浦開車約 85分鐘 · 外國朋友超滿意路線！",
+      sea_ta_n: "[路線 W-4] 泰安 安眠島・花地海邊（西海3大夕陽）", sea_ta_t: "夕陽＋烤貝/花蟹＋度假風咖啡",
+      sea_ta_p1: "花地海水浴場 婆婆爺爺岩夕陽＆花橋散步＋白沙場港大橋",
+      sea_ta_p2: "芳浦港 烤貝生魚片城（09:00–20:00）／花地元祖花蟹店（醬蟹酸菜鍋2人 80,000，★4.66）",
+      sea_ta_p3: "Travel Break Coffee（10:00–20:00，★4.75・熱帶庭園大型咖啡）／Twosome Island Resom",
+      sea_ta_mv: "網浦開車約 1小時50分~2小時 · 建議日落前1小時抵達",
       opt_unbae_n: "[區塊 E-1] 龍仁 雲排丸炭窯（1,500℃炭窯 + 3秒初烤五花肉）", opt_unbae_h: "炭窯 08:00–23:55 · 餐廳 12:00–20:00（午休 15:00–16:00 · 最後點餐 19:00）", opt_unbae_m: "4段溫度炭窯汗蒸＋炭火烤地瓜＋3秒初烤五花肉", opt_unbae_p: "入場 18,000韓元 · 五花肉 16,000~18,000韓元", opt_unbae_mv: "距網浦車程約 35~45分鐘",
       opt_fk_n: "[區塊 E-2] 龍仁 森林炭窯（器興 · 五花肉 + 淋巴按摩）", opt_fk_h: "週一/四–日 24小時 · 週二 ~21:00 · 週三 07:30–24:00（無午休）", opt_fk_m: "傳統炭窯＋館內五花肉餐廳＋淋巴按摩/艾灸", opt_fk_p: "日間 20,000韓元 · 全身按摩 60分 80,000韓元", opt_fk_mv: "距網浦車程約 20~25分鐘",
       opt_ez_n: "[區塊 E-3] 水原 酵素浴（仁溪洞 / 光教）", opt_ez_h: "內身酵素浴 09:00–18:30（週三休）· Spa Ongisup 10:00–20:00（週一・每月第一個週日休）", opt_ez_m: "溫熱發酵酵素浴排毒紓壓（建議電話預約）", opt_ez_p: "單次 35,000韓元 / 66,000韓元", opt_ez_mv: "從網浦搭計程車約 10~15分鐘",
       d7_title: "1/7(四) · 返台日", d7_s1_n: "整理行李・前往仁川機場", d7_s1_t: "待確認班機時間", d7_s1_mv: "機場巴士約 80~100分鐘",
       vOk: "👍 喜歡", vChg: "🔄 想調整", vPass: "⏭️ 略過", memoPh: "輸入備註/需求...",
-      sumTitle: "📝 複製意見摘要", btnCopy: "複製意見摘要", btnReset: "清除選擇", btnConfirmReset: "確定清除？",
+      sumTitle: "📝 傳送意見 / 複製摘要", namePh: "請輸入名字（例如：Jenny / Frances）", btnSendEmail: "📧 直接寄給 Solip", btnCopy: "複製意見摘要", btnReset: "清除選擇", btnConfirmReset: "確定清除？",
+      sending: "正在寄送到 Solip 信箱...", sentOk: "寄送成功！意見已送給 Solip。（首次使用需 Solip 至信箱點擊一次啟用）", sentFail: "寄送失敗，請改點「複製意見摘要」貼到 Line 傳送。",
       copied: "已複製！請直接貼到 Line/Kakao 傳送。", emptySum: "尚未有任何選擇或備註。",
       foot: "※ 所有選擇與備註都會儲存在此裝置瀏覽器中。傳給朋友請直接傳送此 .html 檔案。"
     },
     en: {
       title: "🇹🇼 Jenny & Frances Korea Trip Board",
-      subtitle: "Jan 2(Sat) – 7(Thu), 2027 · Weekend/Day-off: Day trips & Seoul / Mon–Tue: Mangpo & Suwon Local + Pocha",
+      subtitle: "Jan 1(Fri) – 6(Wed), 2027 · Arrive Jan 1 KE2028 ICN T2 20:30 · Depart Jan 6 KE2029 ICN T2 16:20",
       howTo: "Tap Like, Change, or Pass on each spot and add notes, then tap 'Copy Summary' at the bottom.",
-      c_d2: "1/2 Yangpyeong", c_d3: "1/3 Spa & Hanwoo", c_d4: "1/4 Suwon Local", c_d5: "1/5 Oyster & Crab", c_d6: "1/6 Seoul Day", c_pocha: "Suwon Pocha", c_tot: "Est. Total / Person (excl. transit, shopping, crab market price)",
-      tabAll: "All",
-      tagTogether: "Together · Car", tagFriends: "Friends · Near Home", tagMix: "Day: Friends / Night: Together", tagDayOff: "Together · Day Off", tagDepart: "Departure",
+      c_d2: "1/2 Yangpyeong", c_d3: "1/3 Spa & Hanwoo", c_d4: "1/4 Suwon Local", c_d5: "1/5 Oyster & Crab", c_d6: "1/6 Return", c_pocha: "Suwon Pocha", c_tot: "Est. Total / Person (excl. transit, shopping, crab market price)",
+      tabAll: "All", tabD1: "1/1(Fri) Night", tabD6: "1/6(Wed) Fly", tabSeoul: "Seoul Picks",
+      tagTogether: "Together · Car", tagFriends: "Friends · Near Home", tagMix: "Day: Friends / Night: Together", tagDayOff: "Together · Day Off", tagDepart: "Departure", tagMoveNeed: "Date TBD", tagNight: "Arrival · Supper",
+      d1_title: "Jan 1 (Fri) · Arrival & Late-Night Picks (KE2028 · T2 20:30)",
+      d1_warn: "Lands 20:30 at ICN T2 → expected arrival in Mangpo ~22:15–22:45. Please call ahead to confirm New Year's Day hours.",
+      seoul_warn: "Since KE2029 departs Jan 6 (Wed) at 16:20, afternoon/evening Seoul plans on Jan 6 cannot run. Pick your favorites here and we'll move them to another day!",
+      d6_dep_title: "Jan 6 (Wed) · Departure Day (KE2029 · ICN T2 16:20)",
+      d6_fl_n: "✈️ Korean Air KE2029 Return (ICN T2 → TPE)",
+      d6_fl_w: "Updated flight: Departs Jan 6 (Wed) at 16:20 (not Jan 7)! Aim to arrive at ICN T2 by 13:50–14:00 (leave Mangpo 11:40–12:00).",
+      d6_fl_m: "Inbound Jan 1 KE2028 TPE 17:05 → ICN T2 20:30 · Outbound Jan 6 KE2029 ICN T2 16:20 → TPE 18:10",
+      d6_fl_mv: "Airport bus ~80–100 min · Taxi/car ~60–80 min",
+      d6_mo_n: "Morning Pack-up · Light Brunch / Last-minute Shopping",
+      d6_mo_m: "Cafe or Emart Traders near Mangpo/Yeongtong, then depart for ICN T2 at 11:40–12:00",
+      d6_mo_mv: "Previous Jan 6 Seoul picks moved to the 'Seoul Picks' tab so we can reschedule them.",
       lblFeat: "Menu/Highlights", lblHours: "Hours/Break", lblPrice: "Est. Cost", lblMove: "Transit",
       lnkOfficial: "Official Site", lnkBlog: "Blog / Review", lnkRefBlog: "Ref. Blog (Dec 2026)", lnkPopup: "Jan Pop-ups", lnkCall: "Call to reserve", lnkPocha1: "Daepojip Review", lnkPocha2: "Cheonmakjip Menu",
       d2_title: "Jan 2 (Sat) · Yangpyeong Winter Ice Fishing",
       d2_s1_n: "Yangpyeong Soomi Village Festival", d2_s1_t: "Daytime", d2_s1_m: "Indoor trout/smelt fishing, ice sledding, strawberry picking", d2_s1_p: "Dome 10,000 KRW / Strawberry 7,000 KRW", d2_s1_mv: "~88 min drive from Mangpo",
       d3_s2_h: "Daily 12:00–22:00 (No break · L/O 21:30)", d3_s3_h: "Daily 11:00–22:00 (No break)",
-      d4_s1_h: "Daily 10:00–21:00 (No break · L/O 20:30)", d4_s2_h: "Mon–Fri 11:00–22:00 · Sat–Sun 10:00–22:00 (No break)", d4_s3_h: "Open 24/7 (No break)",
+      d4_s1_h: "Daily 10:00–21:00 (No break · L/O 20:30)", d4_s2_h: "Mon–Fri 11:00–22:00 · Sat–Sun 10:00–22:00 (No break)", d4_s3_h: "Open 24/7 (No break · Call to confirm on Jan 1)",
       d5_s1_h: "Daily 11:00–22:00 (Check break time before visit)", d5_s2_h: "Park Man-bae 11:00–22:00 · Namdo 11:00–21:30 (No break)", d5_s4_h: "Daepojip 17:00–03:00 (No break) · Cheonmakjip evening–late (0507-1477-4468)",
       d6_s1_h: "Daelim 11:00–22:00 · Onion Anguk Mon–Fri 07:00–22:00 / Sat–Sun 09:00–22:00 (No break)", d6_s2_h: "Mon–Sat 12:00–20:00 (Break 15:30–17:00 · Closed Sun)", d6_s3_h: "Wed–Mon 18:00–01:00 (No break · Closed Tue)",
       d3_title: "Jan 3 (Sun) · Hanam Spa + Mangpo Korean Beef BBQ",
@@ -920,13 +1138,14 @@
       d4_title: "Jan 4 (Mon) · Mangpo & Suwon Local Day (Friends)",
       d4_s1_n: "Suwon Samgyetang (Yeongtong)", d4_s1_m: "Ginseng chicken soup (rich herbal broth)", d4_s1_p: "~17,000–20,000 KRW / person", d4_s1_mv: "~10–15 min taxi from Mangpo",
       d4_s2_n: "Jung Jiyoung Coffee Roasters Janganmun", d4_s2_m: "Suwon Hwaseong fortress view · Coconut coffee (7,000 KRW)", d4_s2_p: "~10,000–15,000 KRW / person", d4_s2_mv: "~15 min taxi (Haenggung-dong walk)",
-      d4_s3_n: "Seoul 24H Gamjatang Main (Mangpo)", d4_s3_m: "Pork backbone potato soup (open 24/7)", d4_s3_p: "~12,000–18,000 KRW / person", d4_s3_mv: "Mangpo-dong (walk/bus)",
+      d4_s3_n: "Nodaegam Gamjatang Maetan Main (Top Supper Pick · Est. 1988)", d4_s3_m: "Gamjatang (S 29k / M 34k / L 39k) · Kimchi braised pork bone (30k~) · Hangover soup (9k)", d4_s3_p: "~12,000–18,000 KRW / person (takeout OK)", d4_s3_mv: "2 Sannam-ro, Yeongtong-gu · 031-293-5070 · No parking lot",
       d5_title: "Jan 5 (Tue) · Oyster Pancake + Snow Crab & Suwon Pocha",
       d5_s1_n: "Kim Myeong-ja Nakji Madang Yeongtong", d5_s1_t: "Lunch Pick", d5_s1_m: "Oyster soup set / stone-pot rice set (includes oyster pancake)", d5_s1_p: "15,000 KRW / person", d5_s1_mv: "Yeongtong (near home)",
       d5_s2_n: "[Alt] Park Man-bae Bossam / Namdo (Mangpo)", d5_s2_t: "A la carte", d5_s2_m: "Park Man-bae: Oyster pancake 17,000 · Namdo: Oyster pancake 30,000 + Ganjang gejang 40,000", d5_s2_p: "~20,000–35,000 KRW / person", d5_s2_mv: "Within 10 min around Mangpo/Yeongtong",
+      d5_bd_n: "Bindaetteok Sinsa Gwonseon (Top Supper Pick · Oyster Pancake)", d5_bd_t: "16:00–01:00 · Closed Sun", d5_bd_h: "Mon–Sat 16:00–01:00 (Closed Sun · Fri late-night/takeout OK)", d5_bd_m: "Seasonal oyster pancake (18k) · Spicy oyster salad (23k) · Oyster soup (25k) · Assorted jeon (25k) · Mung bean pancake (14k)", d5_bd_p: "~15,000–25,000 KRW / person", d5_bd_mv: "7-min walk from Maetan-Gwonseon Stn · 031-238-7901",
       d5_s3_n: "Seonchang Susan Snow Crab Home Party", d5_s3_t: "After Work", d5_s3_w: "Note: Crab counter closes at 18:00 on weekdays. Call 031-238-2990 during the day to reserve.", d5_s3_m: "Fresh steamed snow crab takeout party", d5_s3_p: "Market price", d5_s3_mv: "~14 min drive from Mangpo",
       d5_s4_n: "Suwon Pocha (Daepojip / Cheonmakjip)", d5_s4_t: "2nd Round · Night", d5_s4_m: "Daepojip (tent vibe, 17:00–03:00): grilled hagfish 16,000 · spicy chicken stew 29,000 / Cheonmakjip (clean indoor): corn cheese 7,000 · crab soup 35,000", d5_s4_p: "~20,000–30,000 KRW / person", d5_s4_mv: "~10–15 min taxi (Ingye-dong / Suwon Stn)",
-      d6_title: "Jan 6 (Wed) · Seoul Day Off (Seongsu, Crab, Bar Cham)",
+      d6_title: "Seoul Highlights (Need Rescheduling · Previously Jan 6)",
       d6_s1_n: "Seongsu Pop-ups + Daelim / Onion Anguk", d6_s1_t: "Daytime", d6_s1_m: "Olive Young N Seongsu, warehouse cafe or hanok cafe (Pandoro 6,500)", d6_s1_p: "~13,000–16,000 KRW cafe (shopping extra)", d6_s1_mv: "~74 min direct train to Seoulsup",
       d6_s2_n: "Jinmi Sikdang (Michelin Bib Gourmand)", d6_s2_t: "12:00–20:00 (Break 15:30–17:00)", d6_s2_m: "Soy-marinated crab (reservation needed · open Wed)", d6_s2_p: "~45,000 KRW / person",
       d6_sp_n: "[Optional] Jongno 3-ga Pocha Street (1st Round)", d6_sp_w: "Bring ~50k KRW cash & passport · Ask prices for market-price seafood · Use subway restrooms · Main Jongno 3-ga stalls are cheaper than Cheonggye 3-ga!", d6_sp_m: "Time Out 2026 'Coolest Neighborhood' #1 · Quieter on winter weekdays · Live shrimp/golbaengi 25k · Octopus/whelk 20k · Dumplings/sujebi 18k", d6_sp_p: "Ikseon-dong · Insadong · Seosulla-gil · Jongmyo · Nakwon Arcade · Cheonggyecheon (walkable)", d6_sp_mv: "Jongno 3-ga Stn Exit 3/6 · 10 min taxi to Bar Cham",
@@ -937,13 +1156,40 @@
       d6_e3_n: "[Exhibition] DDP 'Wayne Thiebaud: The Order of Things'", d6_e3_h: "DDP Museum Hall 1 (near Jongno 3-ga)", d6_e3_m: "105 iconic cake & pie paintings retrospective", d6_e3_p: "23,000 KRW (10% off advance booking)",
       d6_sh_n: "[Musical] 'Rebecca' at Chungmu Art Center", d6_sh_h: "Jan 6 (Wed) 14:30 & 19:30", d6_sh_m: "Top-cast grand Korean musical (near Jongno 3-ga)", d6_sh_p: "A 90k / S 120k / R 150k / VIP 180k KRW",
       d6_f_n: "[Festival] Seoul Winter Festival Walk (Lanterns, Market, Sculptures)", d6_f_h: "Lanterns 18:00–23:00 (~1/31) · Market 17:30–22:00 (~1/10) · Skating 1,000 KRW", d6_f_m: "Cheonggyecheon lanterns, Gwanghwamun Market & light sculptures (media facade ends 1/3)", d6_f_p: "Free (skating rink 1,000 KRW)",
-      tabSpa: "♨️ Charcoal Kiln", spa_title: "♨️ Bonus Block · Traditional Charcoal Kiln Sauna", tagPick: "Pick any!",
+      tabSpa: "♨️ Charcoal Kiln", tabSea: "🌊 Ocean & Clams", spa_title: "♨️ Bonus Block · Traditional Charcoal Kiln Sauna", tagPick: "Pick any!",
+      lblPlay: "Activity", lblEat: "Clam BBQ", lblCafe: "View Cafe",
+      sea_title: "🌊 Weekend Ocean-View Clam BBQ Bundles (Play + BBQ + Cafe)",
+      sea_jb_n: "[Bundle W-1] Jebudo & Jeongok Port (Closest · ~55 min)", sea_jb_t: "Cable Car + Clam BBQ + Cafe",
+      sea_jb_p1: "Seohaerang Marine Cable Car (Wknd 09:00–20:00, last ticket 19:00 · Round-trip 22k / Crystal 25k)",
+      sea_jb_p2: "Jebudo Seonchang (11:00–22:30, 2p 50k / 3p 75k) or Jogae 88 (Sat ~24:00, 88k)",
+      sea_jb_p3: "Haegat (sunset glass view, 10:00–20:00) / Osolgil Garden (bakery cafe, Fri–Sun ~21:30)",
+      sea_jb_cost: "~60k–80k KRW / person (cable car 22–25k + clams 25–40k + cafe 10–15k)",
+      sea_oi_cost: "~40k–55k KRW / person (observatory free + clams 28–40k + cafe 10–15k)",
+      sea_yj_cost: "~55k–75k KRW / person (railbike extra + clams 35–50k + cafe 10–15k)",
+      sea_ta_cost: "~55k–80k KRW / person (beach free + seafood 35–55k + cafe 12–20k)",
+      sea_jb_mv: "~55 min drive from Mangpo · Free cable car parking · Check tide times",
+      sea_oi_n: "[Bundle W-2] Oido & Sihwa Narae (~55 min)", sea_oi_t: "Observatory + Clam BBQ + Cafe",
+      sea_oi_p1: "Moon Observatory (10:00–20:00, free entry & parking) + Oido Red Lighthouse walk",
+      sea_oi_p2: "Cheongchun Clam Pocha Oido (Sat ~02:00, ★4.8) / Jogae 88 Oido (S 69.9k)",
+      sea_oi_p3: "Roa Coffee (Wknd 10:00–21:00, 3-floor ocean view, ★4.8) / Oido Observatory Cafe",
+      sea_oi_mv: "~55 min drive from Mangpo · Best at high tide or sunset",
+      sea_yj_n: "[Bundle W-3] Yeongjongdo & Eurwangni (Incheon Tour Pick)", sea_yj_t: "Railbike + 3-Tier Clams + Cliff Cafe",
+      sea_yj_p1: "Yeongjong Seaside Railbike (Winter 09:00–17:00, last ticket 16:00 · 5.6km ocean track)",
+      sea_yj_p2: "Cheongchun Clam Eurwangni (Fri–Sat ~01:00, ★4.87 · 3-tier scallop tower + ramen bar)",
+      sea_yj_p3: "M.Cliff Cafe (Wknd 10:00–22:00 · Sunset Ade & cliff terrace)",
+      sea_yj_mv: "~85 min drive from Mangpo · Top-rated day trip for foreign friends!",
+      sea_ta_n: "[Bundle W-4] Taean Anmyeondo & Kkotji Beach (Top West-Coast Sunset)", sea_ta_t: "Sunset + Seafood + Resort Cafe",
+      sea_ta_p1: "Kkotji Beach rocks sunset walk & flower bridge + Baeksajang Port bridge",
+      sea_ta_p2: "Bangpo Clam BBQ Town (09:00–20:00) / Kkotji Wonjo Crab (Gegukji set 80k, ★4.66)",
+      sea_ta_p3: "Travel Break Coffee (10:00–20:00, ★4.75 garden cafe) / Twosome Island Resom",
+      sea_ta_mv: "~1h50m–2h drive from Mangpo · Arrive 1 hr before sunset",
       opt_unbae_n: "[Block E-1] Yongin Unbaemaru Charcoal Kiln + 3-sec Pork Belly", opt_unbae_h: "Kiln 08:00–23:55 · Diner 12:00–20:00 (Break 15:00–16:00)", opt_unbae_m: "1,500°C 4-stage charcoal kiln + sweet potatoes + flame-seared pork belly", opt_unbae_p: "Entry 18,000 KRW · Pork belly 16k–18k KRW", opt_unbae_mv: "~35–45 min drive from Mangpo",
       opt_fk_n: "[Block E-2] Yongin Forest Charcoal Kiln (Pork Belly + Massage)", opt_fk_h: "Mon/Thu–Sun 24h · Tue ~21:00 · Wed 07:30–24:00 (No break)", opt_fk_m: "Traditional charcoal kiln + pork belly diner + lymph massage", opt_fk_p: "Day entry 20,000 KRW · 60-min massage 80,000 KRW", opt_fk_mv: "~20–25 min drive from Mangpo",
       opt_ez_n: "[Block E-3] Suwon Enzyme Spa (Ingye / Gwanggyo)", opt_ez_h: "Ingye 09:00–18:30 (Closed Wed) · Gwanggyo 10:00–20:00 (Closed Mon)", opt_ez_m: "Warm fermented enzyme bath for detox & fatigue relief (call ahead)", opt_ez_p: "35,000 KRW (Ingye) / 66,000 KRW (Gwanggyo)", opt_ez_mv: "~10–15 min taxi from Mangpo",
       d7_title: "Jan 7 (Thu) · Departure Day", d7_s1_n: "Pack & Head to Incheon Airport", d7_s1_t: "Flight time TBD", d7_s1_mv: "Airport bus ~80–100 min",
       vOk: "👍 Like", vChg: "🔄 Change", vPass: "⏭️ Pass", memoPh: "Add note / preference...",
-      sumTitle: "📝 Copy Feedback Summary", btnCopy: "Copy Summary", btnReset: "Reset All", btnConfirmReset: "Sure? Clear all",
+      sumTitle: "📝 Send Feedback / Copy Summary", namePh: "Your name (e.g. Jenny / Frances)", btnSendEmail: "📧 Send to Solip", btnCopy: "Copy Summary", btnReset: "Reset All", btnConfirmReset: "Sure? Clear all",
+      sending: "Sending to Solip's email...", sentOk: "Sent! Your feedback is on the way to Solip. (First send requires 1-time activation click in Solip's inbox.)", sentFail: "Send failed. Please tap 'Copy Summary' and paste in LINE.",
       copied: "Copied! Paste it into chat and send back.", emptySum: "No selections or notes yet.",
       foot: "※ Saved locally in this browser. Share this .html file directly with friends."
     }
@@ -970,6 +1216,8 @@
       var k = el.getAttribute("data-i18n");
       if (dict[k]) el.textContent = dict[k];
     });
+    var sn = document.getElementById("senderName");
+    if (sn && dict.namePh) sn.placeholder = dict.namePh;
     renderVoteRows();
     renderSummary();
   }
@@ -1006,18 +1254,60 @@
     });
   }
 
-  function renderSummary() {
-    var dict = I18N[lang];
-    var lines = [];
+  function buildStructuredEmailBody() {
+    var groups = {};
+    var order = [];
+    var total = 0;
     document.querySelectorAll(".card[data-id]").forEach(function(card) {
       var id = card.getAttribute("data-id");
       var st = votes[id];
       if (!st || (!st.v && !st.m.trim())) return;
+      total++;
+      var sec = card.closest(".day-section");
+      var titleEl = sec ? sec.querySelector(".day-title") : null;
+      var secKey = titleEl && titleEl.getAttribute("data-i18n");
+      var secName = (secKey && I18N.ko[secKey]) ? I18N.ko[secKey] : (titleEl ? titleEl.textContent : "기타");
+      var placeEl = card.querySelector(".place-name");
+      var placeKey = placeEl && placeEl.getAttribute("data-i18n");
+      var placeName = (placeKey && I18N.ko[placeKey]) ? I18N.ko[placeKey] : (placeEl ? placeEl.textContent : id);
+      var lbl = st.v === "ok" ? "👍 좋아요" : (st.v === "chg" ? "🔄 변경 요청" : (st.v === "pass" ? "⏭️ 패스" : "메모만"));
+      if (!groups[secName]) { groups[secName] = []; order.push(secName); }
+      groups[secName].push("- " + placeName + " | " + lbl + (st.m.trim() ? " | 메모: " + st.m.trim() : ""));
+    });
+    if (!total) return "";
+    var out = ["총 선택 항목: " + total + "건"];
+    order.forEach(function(secName) {
+      out.push("");
+      out.push("■ " + secName);
+      groups[secName].forEach(function(line) { out.push(line); });
+    });
+    return out.join("\n");
+  }
+
+  function renderSummary() {
+    var dict = I18N[lang];
+    var groups = {};
+    var order = [];
+    var total = 0;
+    document.querySelectorAll(".card[data-id]").forEach(function(card) {
+      var id = card.getAttribute("data-id");
+      var st = votes[id];
+      if (!st || (!st.v && !st.m.trim())) return;
+      total++;
+      var sec = card.closest(".day-section");
+      var secName = (sec && sec.querySelector(".day-title")) ? sec.querySelector(".day-title").textContent : "";
       var name = card.querySelector(".place-name").textContent;
       var lbl = st.v === "ok" ? dict.vOk : (st.v === "chg" ? dict.vChg : (st.v === "pass" ? dict.vPass : ""));
-      lines.push("- " + name + (lbl ? " [" + lbl + "]" : "") + (st.m.trim() ? " : " + st.m.trim() : ""));
+      if (!groups[secName]) { groups[secName] = []; order.push(secName); }
+      groups[secName].push("- " + name + (lbl ? " [" + lbl + "]" : "") + (st.m.trim() ? " : " + st.m.trim() : ""));
     });
-    document.getElementById("summaryArea").value = lines.length ? lines.join("\n") : dict.emptySum;
+    var lines = [];
+    order.forEach(function(secName) {
+      if (secName) lines.push("■ " + secName);
+      groups[secName].forEach(function(line) { lines.push(line); });
+      lines.push("");
+    });
+    document.getElementById("summaryArea").value = total ? lines.join("\n").trim() : dict.emptySum;
   }
 
   document.querySelectorAll(".lang-btn").forEach(function(b) {
@@ -1032,6 +1322,44 @@
       });
     };
   });
+
+  document.getElementById("sendEmailBtn").onclick = function() {
+    var dict = I18N[lang];
+    var summary = document.getElementById("summaryArea").value;
+    var toast = document.getElementById("toast");
+    if (!summary || summary === dict.emptySum) {
+      toast.textContent = dict.emptySum;
+      setTimeout(function() { toast.textContent = ""; }, 3000);
+      return;
+    }
+    var sender = (document.getElementById("senderName").value || "").trim() || "Jenny / Frances";
+    var emailBody = buildStructuredEmailBody();
+    var btn = document.getElementById("sendEmailBtn");
+    btn.disabled = true;
+    toast.textContent = dict.sending;
+    fetch("https://formsubmit.co/ajax/solleep48@gmail.com", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify({
+        _subject: "[K-travel] " + sender + " 여행 의견 도착",
+        _template: "table",
+        _honey: "",
+        sender: sender,
+        language: lang,
+        sent_at: new Date().toLocaleString("ko-KR", { timeZone: "Asia/Seoul" }),
+        feedback: emailBody || summary
+      })
+    })
+    .then(function(res) { return res.json(); })
+    .then(function(data) {
+      btn.disabled = false;
+      toast.textContent = (data && (data.success === "true" || data.success === true)) ? dict.sentOk : dict.sentFail;
+    })
+    .catch(function() {
+      btn.disabled = false;
+      toast.textContent = dict.sentFail;
+    });
+  };
 
   document.getElementById("copyBtn").onclick = function() {
     var box = document.getElementById("summaryArea");
