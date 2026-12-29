@@ -56,13 +56,13 @@
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
   }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 14px 14px 48px; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 14px 14px calc(108px + env(safe-area-inset-bottom)); }
   header.top {
     background: var(--card);
     border: 1px solid var(--line);
     border-radius: 16px;
     padding: 16px;
-    margin-bottom: 12px;
+    margin-bottom: 10px;
   }
   .top-row {
     display: flex;
@@ -114,12 +114,17 @@
   .cost-total strong { color: var(--on-key); }
 
   .day-tabs {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--bg);
     display: flex;
     gap: 6px;
     overflow-x: auto;
-    padding-bottom: 6px;
-    margin-bottom: 12px;
+    padding: 8px 0 10px;
+    margin-bottom: 10px;
     scrollbar-width: none;
+    border-bottom: 1px solid var(--line);
   }
   .day-tabs::-webkit-scrollbar { display: none; }
   .day-tab {
@@ -248,17 +253,118 @@
     min-height: 38px;
   }
 
-  .summary-box {
+  /* Sticky bottom floating action bar */
+  .dock-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 40;
     background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 16px;
-    padding: 16px;
-    margin-top: 16px;
+    border-top: 1px solid var(--line);
+    padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+    box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.08);
   }
-  .summary-box h2 { margin: 0 0 8px; font-size: 16px; }
+  .dock-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .dock-info { display: flex; flex-direction: column; min-width: 0; }
+  .dock-count { font-size: 14px; font-weight: 800; color: var(--text); }
+  .dock-sub { font-size: 11px; color: var(--quiet); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dock-btn {
+    flex: 0 0 auto;
+    border: none;
+    background: var(--key);
+    color: var(--on-key);
+    border-radius: 12px;
+    padding: 11px 18px;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(31, 94, 255, 0.25);
+  }
+  .dock-btn:active { transform: scale(0.98); }
+
+  /* Slide-up bottom sheet */
+  .sheet-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    background: rgba(0, 0, 0, 0.45);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+  }
+  .sheet-backdrop.open { opacity: 1; pointer-events: auto; }
+  .sheet {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 70;
+    max-width: 760px;
+    margin: 0 auto;
+    max-height: 84vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--card);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border: 1px solid var(--line);
+    border-bottom: none;
+    padding: 10px 16px calc(16px + env(safe-area-inset-bottom));
+    transform: translateY(105%);
+    transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+    box-shadow: 0 -12px 36px rgba(0, 0, 0, 0.2);
+  }
+  .sheet.open { transform: translateY(0); }
+  .sheet-handle {
+    width: 38px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--line);
+    margin: 0 auto 10px;
+  }
+  .sheet-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .sheet-head h2 { margin: 0; font-size: 17px; font-weight: 800; }
+  .sheet-close {
+    width: 34px;
+    height: 34px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--fill);
+    color: var(--text);
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .sheet-body { overflow-y: auto; -webkit-overflow-scrolling: touch; flex: 1 1 auto; }
+  .sheet-input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: inherit;
+    background: var(--bg);
+    color: var(--text);
+    margin-bottom: 8px;
+  }
   .summary-area {
     width: 100%;
-    min-height: 110px;
+    min-height: 150px;
+    max-height: 36vh;
     border: 1px solid var(--line);
     border-radius: 10px;
     background: var(--bg);
@@ -908,9 +1014,30 @@
 
   </section>
 
-  <section class="summary-box">
-    <h2 data-i18n="sumTitle">📝 의견 보내기 / 요약 복사</h2>
-    <input type="text" id="senderName" placeholder="보내는 분 이름 (예: Jenny / Frances)" style="width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid var(--border);border-radius:10px;font-size:14px;margin-bottom:8px;background:#fff;" />
+  <footer data-i18n="foot">※ 모든 선택과 메모는 이 기기 브라우저에 저장됩니다. 아래 '의견 보내기'를 누르면 언제든 바로 전송할 수 있어요.</footer>
+</div>
+
+<!-- Sticky bottom dock bar -->
+<div class="dock-bar" id="dockBar">
+  <div class="dock-inner">
+    <div class="dock-info">
+      <div class="dock-count" id="dockCount">선택 0건</div>
+      <div class="dock-sub" id="dockSub" data-i18n="dockHint">눌러서 바로 메일 보내기 · 복사</div>
+    </div>
+    <button class="dock-btn" id="openSheetBtn" data-i18n="btnOpenSheet">📧 의견 보내기</button>
+  </div>
+</div>
+
+<!-- Slide-up bottom sheet -->
+<div class="sheet-backdrop" id="sheetBackdrop"></div>
+<div class="sheet" id="sendSheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <div class="sheet-handle"></div>
+  <div class="sheet-head">
+    <h2 id="sheetTitle" data-i18n="sumTitle">📝 의견 보내기 / 요약 복사</h2>
+    <button class="sheet-close" id="closeSheetBtn" aria-label="Close">×</button>
+  </div>
+  <div class="sheet-body">
+    <input type="text" class="sheet-input" id="senderName" placeholder="보내는 분 이름 (예: Jenny / Frances)" />
     <textarea class="summary-area" id="summaryArea" readonly></textarea>
     <div class="btn-row">
       <button class="primary-btn" id="sendEmailBtn" data-i18n="btnSendEmail">📧 메일로 보내기</button>
@@ -919,9 +1046,7 @@
       <button class="ghost-btn hidden" id="confirmResetBtn" style="color:var(--warn-tx);border-color:var(--warn-tx);" data-i18n="btnConfirmReset">정말 지울까요?</button>
     </div>
     <div class="toast" id="toast"></div>
-  </section>
-
-  <footer data-i18n="foot">※ 모든 선택과 메모는 이 기기 브라우저에 저장됩니다. 친구에게 보낼 때는 이 .html 파일을 전달해 주세요.</footer>
+  </div>
 </div>
 
 <script>
@@ -1013,9 +1138,10 @@
       d7_title: "1/7(목) · 출국일", d7_s1_n: "짐 정리 및 인천공항 이동", d7_s1_t: "항공편 확인 대기", d7_s1_mv: "공항버스(망포역/영통) 약 80~100분 · 시간대 확정 후 배차 안내",
       vOk: "👍 좋아요", vChg: "🔄 변경 요청", vPass: "⏭️ 패스", memoPh: "메모/희망사항 입력...",
       sumTitle: "📝 의견 보내기 / 요약 복사", namePh: "보내는 분 이름 (예: Jenny / Frances)", btnSendEmail: "📧 메일로 보내기", btnCopy: "의견 요약 복사", btnReset: "선택 초기화", btnConfirmReset: "정말 지울까요?",
+      btnOpenSheet: "📧 의견 보내기", dockHint: "눌러서 바로 메일 보내기 · 복사", dockCountZero: "선택 없음", dockCountTpl: "선택 {n}건",
       sending: "솔잎 님 메일로 전송 중...", sentOk: "전송 완료! 솔잎 님 메일로 의견이 전달됐어요. (최초 1회는 솔잎 님 메일함 인증 클릭 후 수신돼요)", sentFail: "전송 실패! '의견 요약 복사'로 라인에 붙여넣어 보내 주세요.",
       copied: "복사 완료! 카톡/라인에 그대로 붙여넣어 보내 주세요.", emptySum: "아직 선택하거나 적은 의견이 없어요.",
-      foot: "※ 모든 선택과 메모는 이 기기 브라우저에 저장됩니다. 친구에게 보낼 때는 이 .html 파일을 전달해 주세요."
+      foot: "※ 모든 선택과 메모는 이 기기 브라우저에 저장됩니다. 아래 '의견 보내기'를 누르면 언제든 바로 전송할 수 있어요."
     },
     zh: {
       title: "🇹🇼 Jenny & Frances 韓國旅遊看板",
@@ -1101,9 +1227,10 @@
       d7_title: "1/7(四) · 返台日", d7_s1_n: "整理行李・前往仁川機場", d7_s1_t: "待確認班機時間", d7_s1_mv: "機場巴士約 80~100分鐘",
       vOk: "👍 喜歡", vChg: "🔄 想調整", vPass: "⏭️ 略過", memoPh: "輸入備註/需求...",
       sumTitle: "📝 傳送意見 / 複製摘要", namePh: "請輸入名字（例如：Jenny / Frances）", btnSendEmail: "📧 直接寄給 Solip", btnCopy: "複製意見摘要", btnReset: "清除選擇", btnConfirmReset: "確定清除？",
+      btnOpenSheet: "📧 傳送意見", dockHint: "點此直接寄信・複製摘要", dockCountZero: "尚未選擇", dockCountTpl: "已選 {n} 項",
       sending: "正在寄送到 Solip 信箱...", sentOk: "寄送成功！意見已送給 Solip。（首次使用需 Solip 至信箱點擊一次啟用）", sentFail: "寄送失敗，請改點「複製意見摘要」貼到 Line 傳送。",
       copied: "已複製！請直接貼到 Line/Kakao 傳送。", emptySum: "尚未有任何選擇或備註。",
-      foot: "※ 所有選擇與備註都會儲存在此裝置瀏覽器中。傳給朋友請直接傳送此 .html 檔案。"
+      foot: "※ 所有選擇與備註皆儲存於此瀏覽器。隨時點選下方「傳送意見」即可寄出。"
     },
     en: {
       title: "🇹🇼 Jenny & Frances Korea Trip Board",
@@ -1189,9 +1316,10 @@
       d7_title: "Jan 7 (Thu) · Departure Day", d7_s1_n: "Pack & Head to Incheon Airport", d7_s1_t: "Flight time TBD", d7_s1_mv: "Airport bus ~80–100 min",
       vOk: "👍 Like", vChg: "🔄 Change", vPass: "⏭️ Pass", memoPh: "Add note / preference...",
       sumTitle: "📝 Send Feedback / Copy Summary", namePh: "Your name (e.g. Jenny / Frances)", btnSendEmail: "📧 Send to Solip", btnCopy: "Copy Summary", btnReset: "Reset All", btnConfirmReset: "Sure? Clear all",
+      btnOpenSheet: "📧 Send Feedback", dockHint: "Tap to email or copy summary", dockCountZero: "None picked", dockCountTpl: "{n} picked",
       sending: "Sending to Solip's email...", sentOk: "Sent! Your feedback is on the way to Solip. (First send requires 1-time activation click in Solip's inbox.)", sentFail: "Send failed. Please tap 'Copy Summary' and paste in LINE.",
       copied: "Copied! Paste it into chat and send back.", emptySum: "No selections or notes yet.",
-      foot: "※ Saved locally in this browser. Share this .html file directly with friends."
+      foot: "※ Saved locally in this browser. Tap 'Send Feedback' at the bottom anytime."
     }
   };
 
@@ -1308,7 +1436,26 @@
       lines.push("");
     });
     document.getElementById("summaryArea").value = total ? lines.join("\n").trim() : dict.emptySum;
+    var dockCount = document.getElementById("dockCount");
+    if (dockCount) {
+      dockCount.textContent = total ? dict.dockCountTpl.replace("{n}", total) : dict.dockCountZero;
+    }
   }
+
+  var sendSheet = document.getElementById("sendSheet");
+  var sheetBackdrop = document.getElementById("sheetBackdrop");
+  function openSheet() {
+    renderSummary();
+    sendSheet.classList.add("open");
+    sheetBackdrop.classList.add("open");
+  }
+  function closeSheet() {
+    sendSheet.classList.remove("open");
+    sheetBackdrop.classList.remove("open");
+  }
+  document.getElementById("openSheetBtn").onclick = openSheet;
+  document.getElementById("closeSheetBtn").onclick = closeSheet;
+  sheetBackdrop.onclick = closeSheet;
 
   document.querySelectorAll(".lang-btn").forEach(function(b) {
     b.onclick = function() { applyLang(b.getAttribute("data-lang")); };
